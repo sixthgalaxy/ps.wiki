@@ -1,4 +1,5 @@
-cd C:/Users/Administrator/Downloads
+`cd C:/Users/Administrator/Downloads
+
 powershell -command "& {iwr https://www.microsoft.com/web/handlers/webpi.ashx?command=getinstallerredirect'&'appid=urlrewrite2 -OutFile urlrewrite2.exe}"
 
 
@@ -22,3 +23,4 @@ commands:
         run_my_script: 
               command: powershell -command "& {iwr https://www.microsoft.com/web/handlers/webpi.ashx?command=getinstallerredirect'&'appid=urlrewrite2 -OutFile urlrewrite2.exe}"
               
+`
